@@ -1,0 +1,13 @@
+severity,user,finding,cis_control
+CRITICAL,<root_account>,no MFA,CIS 1.5 - MFA on the root account
+CRITICAL,<root_account>,access key older than 90 days,CIS 1.4 - No access keys on the root account
+HIGH,bob.dev,no MFA,CIS 1.10 - MFA for all console users
+MEDIUM,bob.dev,access key older than 90 days,CIS 1.14 - Rotate access keys every 90 days
+HIGH,carol.finance,no MFA,CIS 1.10 - MFA for all console users
+MEDIUM,carol.finance,unused for 90+ days,CIS 1.12 - Disable unused credentials
+MEDIUM,dave.contractor,access key older than 90 days,CIS 1.14 - Rotate access keys every 90 days
+MEDIUM,dave.contractor,unused for 90+ days,CIS 1.12 - Disable unused credentials
+MEDIUM,svc-backup,access key older than 90 days,CIS 1.14 - Rotate access keys every 90 days
+HIGH,frank.intern,no MFA,CIS 1.10 - MFA for all console users
+CRITICAL,alice.admin,full admin policy (AdminAccess),CIS 1.16 - No full '*:*' admin policies
+CRITICAL,dave.contractor,full admin policy (ContractorFull),CIS 1.16 - No full '*:*' admin policies

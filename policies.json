@@ -1,0 +1,32 @@
+[
+  {
+    "user": "alice.admin",
+    "policy": "AdminAccess",
+    "Action": "*",
+    "Resource": "*"
+  },
+  {
+    "user": "bob.dev",
+    "policy": "DevS3Access",
+    "Action": "s3:*",
+    "Resource": "arn:aws:s3:::dev-bucket/*"
+  },
+  {
+    "user": "dave.contractor",
+    "policy": "ContractorFull",
+    "Action": "*",
+    "Resource": "*"
+  },
+  {
+    "user": "erin.ops",
+    "policy": "EC2ReadOnly",
+    "Action": "ec2:Describe*",
+    "Resource": "*"
+  },
+  {
+    "user": "svc-backup",
+    "policy": "BackupWrite",
+    "Action": "s3:PutObject",
+    "Resource": "arn:aws:s3:::backups/*"
+  }
+]
